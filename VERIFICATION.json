@@ -1,0 +1,14 @@
+{
+ "service": "tee-verifier",
+ "command": "python3 -m pytest -q",
+ "exit": 0,
+ "result": "======================== 16 passed, 6 warnings in 1.73s ========================",
+ "test_files": 2,
+ "seconds": 3.49,
+ "evidence_class": "MEASURED_LOCAL_NOT_INDEPENDENTLY_REPRODUCIBLE",
+ "limit": "Source is withheld, so this run cannot be reproduced by a third party; it is a recorded local test run, not an audit.",
+ "related_sealed_bundles": [
+  "e323-surface-attestation-2026-11-25",
+  "e330-live-state-attestation-2026-11-25"
+ ]
+}
